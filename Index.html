@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>E-COMMERCE BAGS</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='CSS/Index.css'>
+    <link rel='stylesheet' type='text/css' media='screen' href='dist/style.css'>
+
+    
+    <link rel="stylesheet" href="Library/Flaticon/css/all.css">
+    <link rel="stylesheet" href="Library/Flaticon/css/all.min.css">
+    <!-- <link rel="stylesheet" href="Bootstrap/css/bootstrap.min.css"> -->
+
+    <link rel="stylesheet" href="Fonts/icomoon/style.css">
+    <link rel="stylesheet" href="Fonts/flaticon/font/_flaticon.css">
+</head>
+<body>
+
+  <section class="top--header w-screen bg-orange-500" id="top$header">
+    <div class="top--header--wrapper w-screen d-flex text-white ax justify-c">
+      <div class="welcome--text"><span>welcome! to backpack.com</span></div>
+      <div class="contact--text d-flex">
+        <div class="contact--mail"><i class="fa-regular fa-envelope"></i><span> backpack@mail.com</span></div>
+        <div class="contact--tel"><i class="fa fa-mobile-alt"></i><span> +234 913 199 6037</span></div>
+      </div>
+    </div>
+  </section>
+  <header class="main--header w-screen bg-white" id="main$header">
+    <div class="main--header-wrapper w-screen bg-white d-flex ax justify-c">
+      <div class="main--logo ax d-flex" id="main$logo">
+        <i class="fa-solid fa-bag-shopping text-orange-500"></i><h3 class="logo-text">backpack</h3>
+      </div>
+      <nav class="navigation--link" id="nav$link">
+        <ul>
+          <li class="nav--item" onclick="offsidebar()"><i class="fa-solid fa-close"></i></li>
+          <li class="nav--item"><a href="" class="text-orange-500"><span>Home</span></a></li>
+          <li class="nav--item"><a href=""><span>Bags</span></a></li>
+          <li class="nav--item"><a href=""><span>Collection</span></a></li>
+          <li class="nav--item"><a href=""><span>Man</span></a></li>
+          <li class="nav--item"><a href=""><span>Woman</span></a></li>
+          <li class="nav--item"><a href=""><span>About Us</span></a></li>
+          <li class="nav--item"><a href=""><span>Contact Us</span></a></li>
+          <li class="nav--item"><a href=""><span>Blog</span></a></li>
+        </ul>
+      </nav>
+      <div class="last--node-wrapper d-flex ax">
+        <!-- ==================== START SEARCH FORM ==================== -->
+        <form action="" class="search--form ax d-flex bg-white" method="post" id="search$form">
+          <button class="search--btn" id="search$btn"><i class="fa fa-search"></i></button>
+          <input type="text" name="search" id="search$input" class="search--input" placeholder="search">
+        </form>
+        <!-- ==================== END SEARCH FORM ==================== -->
+        <div class="last--node-icons d-flex ax">
+          <button class="fav--btn" id="fav$btn"><i class="fa-regular fa-heart"></i></button>
+          <button class="auth--btn" id="auth$btn"><i class="fa-regular fa-user"></i></button>
+          <button class="cart--btn" id="cart$btn"><i class="fa fa-shopping-cart"></i></button>
+        </div>
+        <!-- ==================== START CART CONTAINER ==================== -->
+        <section class="cart--container" id="cart$container">
+          <div class="cart--wrapper px-0.5">
+            <header class="cart--header d-flex justify-c"><h3>My Cart</h3><button id="closeCart"><i class="fa-solid fa-close"></i></button></header>
+            <main class="cart--main--container px-0.5"></main>
+            <footer class="cart--footer px-0.5">
+              <div class="total--text"><h4>Subtotal</h4><span>$350.00</span></div><button class="checkout--btn" id="checkout$btn">Checkout</button>
+            </footer>
+          </div>
+        </section>
+        <!-- ==================== END CART CONTAINER ==================== -->
+        <button class="menu--btn" id="menu$btn" onclick="onsidebar()"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main--section w-screen bg-white" id="main">
+    <div class="main--section-wrapper d-flex justify-c">
+      <section class="main--text-section">
+        <div class="main--text-wrapper">
+          <div class="info--text"><span class="text-gray-500">TRENDING COLLECTIONS</span></div>
+          <div class="main--text"><h1 class="text-black">We Care About Daily Load</h1></div>
+            <p>
+              Lorem ipsum dolor, sit amet consectetur adipisicing elit. 
+              Ea commodi, impedit placeat quisquam recusandae sequi, 
+              laborum delectus itaque cupiditate at eum ratione id 
+            </p>
+          <div class="main--btn-wrapper d-flex ax">
+            <button class="shop--btn bg-black text-white" id="shop$btn"><span>Shop Now</span><span><i class="fa fa-arrow-right"></i></span></button>
+            <button class="video--btn" id="video$btn"><span><i class="fa fa-play"></i></span><span>Watch Video</span></button>
+          </div>          
+        </div>
+      </section>
+      <section class="main--image-section">
+        <div class="main--image-wrapper">
+          <img src="IMG/bag_1.png" id="main$img">
+          <div class="toggle-color">
+            <button class="orange bg-orange-500" id="orange"></button>
+            <button class="black bg-black" id="black"></button>
+            <button class="green bg-green-500" id="green"></button>
+            <button class="grey bg-gray-500" id="grey"></button>
+            <button class="blue bg-blue-500" id="blue"></button>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <section class="info--display w-screen">
+    <div class="info--display-wrapper bg-orange-500 d-flex w-screen ax">
+      <div class="info--container text-white"><h3>1000+</h3><span>Bag Collections</span></div>
+      <div class="info--container text-white"><h3>5000+</h3><span>Satisfied Customers</span></div>
+      <div class="info--container text-white"><h3>100+</h3><span>Daily Orders</span></div>
+    </div>
+  </section>
+
+  <section class="products-section w-screen bg-white">
+    <div class="product-wrapper w-screen bg-white">
+      <div class="product--header"><h3>FEATURED PRODUCTS</h3></div>
+      <div class="product-container bg-white d-flex justify-c">
+
+         <div class="product--card">
+          <div class="product--card-img"><img src="IMG/bag_1.png" width="350"></div>
+          <div class="product--card-txt">
+            <div class="product--label">
+              <div class="label--header"><h4>Duis pulvinar obortis</h4></div>
+              <div class="label--main d-flex ax">
+                <div class="label-price"><span>$30,000</span></div>
+                <div class="product-btn-container d-flex">
+                  <button id="wishList"><i class="icon-heart-o"></i></button>
+                  <button id="cartBtn"><i class="fa fa-shopping-cart"></i><span>Add to Cart</span></button>
+                </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product--card">
+          <div class="product--card-img"><img src="IMG/hand_bag.png" width="350"></div>
+          <div class="product--card-txt">
+            <div class="product--label">
+              <div class="label--header"><h4>Duis pulvinar obortis</h4></div>
+              <div class="label--main d-flex ax">
+                <div class="label-price"><span>$30,000</span></div>
+                <div class="product-btn-container d-flex">
+                  <button id="wishList"><i class="icon-heart-o"></i></button>
+                  <button id="cartBtn"><i class="fa fa-shopping-cart"></i><span>Add to Cart</span></button>
+                </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product--card">
+          <div class="product--card-img"><img src="IMG/kid_bag.png" width="400"></div>
+          <div class="product--card-txt">
+            <div class="product--label">
+              <div class="label--header"><h4>Duis pulvinar obortis</h4></div>
+              <div class="label--main d-flex ax">
+                <div class="label-price"><span>$30,000</span></div>
+                <div class="product-btn-container d-flex">
+                  <button id="wishList"><i class="icon-heart-o"></i></button>
+                  <button id="cartBtn"><i class="fa fa-shopping-cart"></i><span>Add to Cart</span></button>
+                </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product--card">
+          <div class="product--card-img"><img src="IMG/hand_bag_2.png" width="400"></div>
+          <div class="product--card-txt">
+            <div class="product--label">
+              <div class="label--header"><h4>Duis pulvinar obortis</h4></div>
+              <div class="label--main d-flex ax">
+                <div class="label-price"><span>$30,000</span></div>
+                <div class="product-btn-container d-flex">
+                  <button id="wishList"><i class="icon-heart-o"></i></button>
+                  <button id="cartBtn"><i class="fa fa-shopping-cart"></i><span>Add to Cart</span></button>
+                </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product--card">
+          <div class="product--card-img"><img src="IMG/bag_4.png" width="350"></div>
+          <div class="product--card-txt">
+            <div class="product--label">
+              <div class="label--header"><h4>Duis pulvinar obortis</h4></div>
+              <div class="label--main d-flex ax">
+                <div class="label-price"><span>$30,000</span></div>
+                <div class="product-btn-container d-flex">
+                  <button id="wishList"><i class="icon-heart-o"></i></button>
+                  <button id="cartBtn"><i class="fa fa-shopping-cart"></i><span>Add to Cart</span></button>
+                </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product--card">
+          <div class="product--card-img"><img src="IMG/hand_bag_1.png" alt=""></div>
+          <div class="product--card-txt">
+            <div class="product--label">
+              <div class="label--header"><h4>Duis pulvinar obortis</h4></div>
+              <div class="label--main d-flex ax">
+                <div class="label-price"><span>$30,000</span></div>
+                <div class="product-btn-container d-flex">
+                  <button id="wishList"><i class="icon-heart-o"></i></button>
+                  <button id="cartBtn"><i class="fa fa-shopping-cart"></i><span>Add to Cart</span></button>
+                </div>
+                </div>
+              </div>
+            </div>
+          </div>
+         </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about--section w-screen bg-white">
+    <div class="about-section-wrapper w-screen bg-white d-flex justify-c ax">
+      <div class="about-section-image"><img src="IMG/bag_1.png" alt=""></div>
+      <div class="about-section-text bg-black px-1.5">
+        <h3 class="text-orange-500">Get to Know More About Us</h3>
+        <p class="text-white">
+          Lorem ipsum, dolor sit amet consectetur adipisicing elit. 
+          Perspiciatis ea repudiandae perferendis doloremque voluptas 
+          est obcaecati. Iure incidunt, quam sit accusamus officia aperiam, 
+          et perferendis, expedita pariatur veniam sed modi!
+        </p>
+        <button class="about--btn text-black bg-white" id="about$btn">see more!</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="travel--banner w-screen">
+    <div class="travel--text-wrapper">
+          <div class="travel--text"><span class="text-orange-500">TRAVEL COLLECTIONS</span></div>
+          <div class="main--travel-text"><h1 class="text-black">Shop Out Travelling Fashion Collections today and Travel in Style</h1></div>
+          <div class="main--travel-paragraph">
+            <p>
+              Lorem ipsum dolor, sit amet consectetur adipisicing elit. 
+              Ea commodi, impedit placeat quisquam recusandae sequi, 
+              laborum delectus itaque cupiditate at eum ratione id 
+            </p>
+          </div><br>
+          <div class="main--btn-wrapper d-flex ax">
+            <button class="shop--btn bg-black text-white" id="shop$btn"><span>Shop Now</span><span><i class="fa fa-arrow-right"></i></span></button>
+          </div>          
+        </div>
+  </section>
+
+  <footer class="main--footer w-screen bg-white px-0.5">
+    <div class="main--footer-wrapper bg-white d-flex justify-e">
+      <div class="footer-container-company">
+        <ul>
+          <h4>Company</h4><br>
+          <li class="nav--item"><a href=""><span>Home</span></a></li>
+          <li class="nav--item"><a href=""><span>Bags</span></a></li>
+          <li class="nav--item"><a href=""><span>Collection</span></a></li>
+          <li class="nav--item"><a href=""><span>Man</span></a></li>
+          <li class="nav--item"><a href=""><span>Woman</span></a></li>
+        </ul>
+      </div>
+      <div class="footer-container-information">
+        <ul>
+          <h4>Information</h4><br>
+          <li class="nav--item"><a href=""><span>About Us</span></a></li>
+          <li class="nav--item"><a href=""><span>Contact Us</span></a></li>
+          <li class="nav--item"><a href=""><span>My Account</span></a></li>
+          <li class="nav--item"><a href=""><span>Wishlist</span></a></li>
+          <li class="nav--item"><a href=""><span>Checkout</span></a></li>
+        </ul>
+      </div>
+      <form action="" class="subscription--form" id="subscribe$form">
+        <div class="form--header"><h4 class="">Sign Up Now & Get 10% Off</h4><span>Be the first to hear about special offers, new arrivals & more.</span></div>
+        <div class="form-input"><input type="email" placeholder="Enter your email address" id="subscribe$input" required><button class="sub--btn">Subscribe</button></div>
+      </form>
+    </div>
+    <div class="bottom--footer bg-black text-white">&copy; Bulus Joel | 2025</div>
+  </footer>
+  <script src="JS/Index.js"></script>
+</body>
+</html>
